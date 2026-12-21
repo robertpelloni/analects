@@ -46,7 +46,7 @@ Public-domain English translations:
 Not public domain: D. C. Lau (Penguin, 1979), Edward
 Slingerland (2003), Simon Leys (1997).
 
-**THE RULING ROBERT OWES — translation base.** Recommendation:
+**THE RULING — DECIDED Dec 20, 2026 (record in §7) — translation base.** Recommendation:
 **Legge (1861)** — no serious contest; the question is whether
 to print his text as-is (period spellings, "the Master" idiom)
 or normalize silently (recommendation: as-is; normalization is
@@ -89,3 +89,19 @@ an edit, and edits are logged).
 ## 6. The grouping this book lives in — The Four Books and the Thirteen Classics
 
 The Analects is one of Zhu Xi's Four Books — the imperial examination core for six centuries — inside the wider Thirteen Classics. Its grouping is curricular: a civilization's set texts. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
+
+## 7. DECISIONS — adopted Dec 20, 2026 (Robert's ruling)
+
+Robert, Dec 20, 2026 (~20:40 EST), superseding his 20:07
+hold on implementation: "please implement at your
+recommendation and discretion." The recommendations of §§3
+and 5 are therefore adopted as recorded below. **Scope
+boundary, unchanged: adopting these parameters does NOT start
+generation.** The production runs remain under Robert's hold
+until he lifts it for this program.
+
+- **Translation base — DECIDED: Legge (1861)**, printed
+  **as-is** — period spellings and the "the Master" idiom
+  stand; normalization would be an edit, and edits are logged,
+  not made silently.
+- **Unit policy — DECIDED: the 20 books are the units.**

@@ -32,7 +32,7 @@ generation follows bible4's rule. Fidelity firewall throughout:
 base-text quotations and §3 rewrites keep their disciplined
 form; intensification lives in framing and commentary only.
 
-## Rulings Robert owes (detail in ORIGINS.md §3 and §5)
+## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
 
-- Translation base — Legge (1861) recommended, printed as-is
-- Unit policy — 20 books as units recommended
+- Base: **Legge (1861)**, printed as-is
+- Units: **the 20 books**
