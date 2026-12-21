@@ -85,3 +85,7 @@ an edit, and edits are logged).
 - Base-text ruling (above), including the as-is question.
 - Unit policy: 20 books as units (recommended) vs thematic
   clusters across books.
+
+## 6. The grouping this book lives in — The Four Books and the Thirteen Classics
+
+The Analects is one of Zhu Xi's Four Books — the imperial examination core for six centuries — inside the wider Thirteen Classics. Its grouping is curricular: a civilization's set texts. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
